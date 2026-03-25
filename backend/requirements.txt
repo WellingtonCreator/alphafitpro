@@ -5,3 +5,5 @@ motor
 pymongo
 bcrypt
 pyjwt
+email-validator
+pydantic[email]
